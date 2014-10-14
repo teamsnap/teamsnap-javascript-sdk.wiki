@@ -1,9 +1,9 @@
 * [[Quick start|quick-start]]
-* [[Overview of TeamSnap.js|An Overview]]
-  * [[Callbacks and promises|An Overview#callbacks-and-promises]]
-  * Collections and Items
-  * Links, Commands, and Queries
-  * Load, create, save, and delete
+* [[Overview of TeamSnap.js|Overview]]
+  * [[Callbacks and promises|Overview#callbacks-and-promises]]
+  * [[Collections and Items|Overview#collections-and-items]]
+  * [[Links, Queries, and Commands|Overview#links-queries-and-commands]]
+  * [[Load, create, save, and delete|Overview#load-create-save-and-delete]]
 * [[Persistence|persistence]]
   * Linking
   * Single instance enforced
