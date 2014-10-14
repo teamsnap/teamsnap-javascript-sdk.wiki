@@ -1,5 +1,3 @@
-# Overview of TeamSnap.js
-
 * [[Conventions|Overview#conventions]]
 * [[Callbacks and promises|Overview#callbacks-and-promises]]
 * [[Collections and Items|Overview#collections-and-items]]
