@@ -1,3 +1,5 @@
+TeamSnap.js provides programmatic access to TeamSnap's API from JavaScript. It handles the oAuth flow, loading and saving data, and everything else the API offers.
+
 * [[Quick start|Quick-Start]]
 * [[Overview of TeamSnap.js|Overview]]
   * [[Conventions|Overview#conventions]]
