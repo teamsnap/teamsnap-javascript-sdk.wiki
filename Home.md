@@ -1,4 +1,4 @@
-* [[Quick start|quick-start]]
+* [[Quick start|Quick-Start]]
 * [[Overview of TeamSnap.js|Overview]]
   * [[Conventions|Overview#conventions]]
   * [[Callbacks and promises|Overview#callbacks-and-promises]]
