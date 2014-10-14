@@ -1,6 +1,6 @@
 * [[Quick start|quick-start]]
-* [[Overview of TeamSnap.js|Overview]]
-  * [[Callbacks and promises|Overview#callbacks-and-promises]]
+* [[Overview of TeamSnap.js|An Overview]]
+  * [[Callbacks and promises|An Overview#callbacks-and-promises]]
   * Collections and Items
   * Links, Commands, and Queries
   * Load, create, save, and delete
