@@ -9,4 +9,5 @@
   * [[Linking|Persistence#linking]]
   * [[Single instance enforced|Persistence#single-instance-enforced]]
   * [[Rollback|Persistence#rollback]]
+  * [[Domain smart|Persistence#domain-smart]]
   * [[Memory concerns|Persistence#memory-concerns]]
