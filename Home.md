@@ -1,12 +1,12 @@
 * [[Quick start|quick-start]]
 * [[Overview of TeamSnap.js|Overview]]
+  * [[Conventions|Overview*conventions]]
   * [[Callbacks and promises|Overview#callbacks-and-promises]]
   * [[Collections and Items|Overview#collections-and-items]]
   * [[Links, Queries, and Commands|Overview#links-queries-and-commands]]
   * [[Load, create, save, and delete|Overview#load-create-save-and-delete]]
-* [[Persistence|persistence]]
-  * Linking
-  * Single instance enforced
-  * Rollback
-  * Sorting is manual (future feature)
-  * Removing from memory and memory concerns
+* [[Persistence|Persistence]]
+  * [[Linking|Persistence#linking]]
+  * [[Single instance enforced|Persistence#single-instance]]
+  * [[Rollback|Persistence#rollback]]
+  * [[Memory concerns|Persistence#memory-concerns]]
