@@ -1,5 +1,11 @@
 # Overview of TeamSnap.js
 
+* [[Conventions|Overview#conventions]]
+* [[Callbacks and promises|Overview#callbacks-and-promises]]
+* [[Collections and Items|Overview#collections-and-items]]
+* [[Links, Queries, and Commands|Overview#links-queries-and-commands]]
+* [[Load, create, save, and delete|Overview#load-create-save-and-delete]]
+
 ## Conventions
 
 ### Camelcasing
