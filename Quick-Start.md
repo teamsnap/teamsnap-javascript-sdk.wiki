@@ -31,13 +31,13 @@ teamsnap.init(clientId);
 Once you have initialized TeamSnap.js you can then authorize the app. If you've previously authorized and stored the token (e.g. in sessionStorage) you may auth immediately.
 
 ```javascript
-if (teamsnap.isAuthed()) {
-  teamsnap.auth(function(err, sdk) {
+if (teamsnap.hasSession()) {
+  teamsnap.auth();
+  teamsnap.loadCollections(function(err) {
     if (err) {
       alert('Error loading TeamSnap SDK');
       return;
     }
-    teamsnap = sdk;
     teamsnap.loadTeams(onTeamsLoad);
   });
 }
@@ -48,13 +48,14 @@ Otherwise the user will need to go through the oauth browser flow.
 ```javascript
 var redirect = ''; // One of the redirect URLs entered when creating your application, must be same-domain
 var scopes = ['read', 'write'];
-teamsnap.startBrowserAuth(redirect, scopes, function(err, sdk) {
+teamsnap.startBrowserAuth(redirect, scopes, function(err) {
   if (err) {
     alert('Error loading TeamSnap SDK');
     return;
   }
-  teamsnap = sdk;
-  teamsnap.loadTeams(onTeamsLoad);
+  teamsnap.loadCollections(function(err) {
+    teamsnap.loadTeams(onTeamsLoad);
+  });
 });
 ```
 
