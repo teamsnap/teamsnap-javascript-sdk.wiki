@@ -49,7 +49,7 @@ teamsnap.loadTeam(1234).then(loadTeamMembers).then(displayTeam).fail(showError);
 
 ## Collections and Items
 
-The TeamSnap API follows the [Collection+JSON](http://amundsen.com/media-types/collection/) format adding an extention for [Commands]*(https://gist.github.com/semmons99/6280650). This allows the API to be self-documenting and reduce breaking changes. Because of this, TeamSnap.js works in Collections and Items, though you don't need to know how it works to use the TeamSnap.js.
+The TeamSnap API follows the [Collection+JSON](http://amundsen.com/media-types/collection/) format adding an extention for [Commands](https://gist.github.com/semmons99/6280650). This allows the API to be self-documenting and reduce breaking changes. Because of this, TeamSnap.js works in Collections and Items, though you don't need to know how it works to use the TeamSnap.js.
 
 ### Collections
 
