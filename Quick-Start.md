@@ -1,4 +1,4 @@
-TeamSnap.js can be used on the server with Node.js or in the browser.
+TeamSnap.js is a client framework that can be used in the browser.
 
 ## Browser
 
